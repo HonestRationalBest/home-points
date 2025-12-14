@@ -1,0 +1,17 @@
+.env
+score.json
+users.json
+bot.log
+bot_error.log
+bot_console.log
+nssm.exe
+nssm.zip
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+.Python
+venv/
+env/
+ENV/
+
